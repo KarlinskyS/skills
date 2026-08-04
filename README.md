@@ -211,6 +211,7 @@ Skills I use daily for code work.
 - **[codebase-design](./skills/engineering/codebase-design/SKILL.md)** — Shared discipline and vocabulary for designing deep modules: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface.
 - **[code-review](./skills/engineering/code-review/SKILL.md)** — Two-axis review of the diff since a fixed point: **Standards** (does it follow the repo's coding standards, plus a Fowler smell baseline?) and **Spec** (does it faithfully implement the originating issue/PRD?), run as parallel sub-agents so neither pollutes the other.
 - **[resolving-merge-conflicts](./skills/engineering/resolving-merge-conflicts/SKILL.md)** — Work through an in-progress git merge or rebase conflict hunk by hunk, resolving by intent traced to each side's primary source, then finish the operation — never `--abort`.
+- **[audit-feature-structure](./skills/engineering/audit-feature-structure/SKILL.md)** — Полный аудит feature/entity-слайсов в FSD-проекте: структура (слои, имена, barrel) и антипаттерны кода (useEffect, useState, лишние абстракции, именование по домену, TypeScript). Каждая находка — «мы ОБЯЗАНЫ» с детальным объяснением.
 
 ### Productivity
 

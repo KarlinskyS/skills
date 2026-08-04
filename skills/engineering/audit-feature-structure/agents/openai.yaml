@@ -1,0 +1,3 @@
+interface:
+  display_name: "Audit Feature Structure"
+  short_description: "Audit FSD feature/entity slices for structure and code antipatterns"

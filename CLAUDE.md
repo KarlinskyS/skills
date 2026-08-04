@@ -1,3 +1,9 @@
+# Language
+
+Always communicate with the user in **Russian**.
+
+# Structure
+
 Skills are organized into bucket folders under `skills/`:
 
 - `engineering/` — daily code work
