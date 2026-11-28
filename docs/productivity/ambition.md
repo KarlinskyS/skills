@@ -18,7 +18,7 @@ It never executes the task. It reads what it needs, writes nothing to disk, and 
 
 ## When to reach for it
 
-You invoke this by typing `/ambition`. The agent won't reach for it on its own.
+Type `/ambition`, or ask the agent to run it — it can start the skill itself when you name it.
 
 Reach for it when a task feels like you're updating the numbers in a template: a report, an analysis, a fix, a deliverable you suspect could be worth far more. If you already know what to build and want the plan's soft spots found, use [grill-me](https://aihero.dev/skills-grill-me) instead.
 

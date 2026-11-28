@@ -1,7 +1,6 @@
 ---
 name: ambition
 description: Challenge and elevate a task before it runs — across speed, altitude, depth, and range — and hand back an execution-ready spec.
-disable-model-invocation: true
 ---
 
 # Ambition
