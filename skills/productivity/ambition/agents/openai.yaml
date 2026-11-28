@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ambition"
+  short_description: "Elevate a task into an execution-ready spec"
+policy:
+  allow_implicit_invocation: false
